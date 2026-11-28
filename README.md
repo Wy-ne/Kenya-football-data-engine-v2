@@ -83,13 +83,18 @@ This project will not cover the following areas:
 - Tuples: Representing fixed information such as match results.
 - Dictionaries: Organizing individual player information and statistics.
 - Sets: Identifying unique players, clubs and seasons.
-  **Functions**
+
+**Functions**
 - User-defined functions will perform reusable operations such as searching for players, calculating statistics, comparing performances and validating data.
+
 **Object-Oriented Programming (OOP)**
 - User-defined class will represent football entities such as players, allowing the application to organize related data and operations using objects.
+
 **File Handling**
 - Used to read, import and process football datasets from CSV files and export processed records when necessary.
+
 **Exception Handling and Input Validation**
 - Used to handle errors, validate user inputs, manage missing files and prevent invalid data from being stored in the database.
+
 **Database Operations**
 - SQL and SQLite will be used to create database tables, insert, retrieve, update and delete football records, and query player performance statistics across multiple seasons.
