@@ -14,6 +14,7 @@ This project proposes to develop a Python-based Kenyan Premier League Player Per
 ## 3. Project Objectives
 **General Objective**
 To develop a Python-based application for collecting, managing and analyzing Kenyan Premier League player performance statistics across multiple seasons.
+
 **Specific Objectives**
 - To collect and organize Kenyan Premier League statistics from available data sources.
 - To implement data cleaning and validation techniques to improve data accuracy and consistency.
@@ -42,11 +43,13 @@ Through an interactive application, users will be able to search for players, re
 - Season information - Season name and year
 - Match information - Match date, match scores and participating teams
 - Player performance - Goals, assists
+
 **Proposed Data Sources**
 - Football Kenya Federation (FKF)
 - Kenyan Premier League (KPL)
 - Football Statistics Websites
 - CSV files
+
 **Data Formats**
 The application will work with CSV files for data import, Python data structures for processing and a relational database for storing and retrieving football records.
 
@@ -67,6 +70,7 @@ The application will work with CSV files for data import, Python data structures
 - Storing football statistics in a relational database.
 - Searching for players and retrieving their historical performance records.
 - Displaying player statistics and performance insights through an interactive StreamIit dashboard.
+
 **Out of Scope**
 This project will not cover the following areas:
 - Live match updates and real-time score tracking.
@@ -76,8 +80,9 @@ This project will not cover the following areas:
 - Automated data collection from every football website.
 
   ## 9. Python Concepts to Demonstrate
-  **Variables, Data Types and Control Flow**
+**Variables, Data Types and Control Flow**
 - Used to store player information and statistics, while conditional statements and loops will control program execution and data processing.
+
 **Data Structures**
 - Lists: Storing collections of player records.
 - Tuples: Representing fixed information such as match results.
