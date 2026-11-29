@@ -38,20 +38,17 @@ Through an interactive application, users will be able to search for players, re
 
 ## 6. Data Requirements and Sources
 **Data requirements**
-- Player information - Player name, age, nationality and playing position
-- Club information - Club name
-- Season information - Season name and year
-- Match information - Match date, match scores and participating teams
-- Player performance - Goals, assists
+- Player: player name
+- Club: name of club the player represents
+- Performance: number of goals scored
+- Season: football season in which the goals were scored
+- Source: website from which the record was collected
+**Data Sources**
+- Kenya Football Data: Primary data source used to collect Kenyan Premier League Top Scorers statistics for the 2024/2025 and 2025/2026 seasons.
+- CSV files: Used to organize and import the collected player statistics into Python application
 
-**Proposed Data Sources**
-- Football Kenya Federation (FKF)
-- Kenyan Premier League (KPL)
-- Football Statistics Websites
-- CSV files
-
-**Data Formats**
-The application will work with CSV files for data import, Python data structures for processing and a relational database for storing and retrieving football records.
+**Data Collection and Storage**
+Player statistics are collected from the Kenya Football Data and initially organized using Google Sheets. The collected records will be exported into CSV format, cleaned and processed using Python and Pandas, and stored in an SQLite relational database.
 
 ## 7. Proposed Technology Stack
 - Python - Is the main programming language for application development, data processing and business logic.
