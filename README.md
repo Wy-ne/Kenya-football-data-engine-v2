@@ -23,18 +23,17 @@ To develop a Python-based application for collecting, managing and analyzing Ken
 - To create an interactive dashboard for presenting player statistics and performance insights using data visualizations.
 
 ## 4. Proposed Solution
-This project proposes to develop a Python-based Kenyan Premier League Player Performance Tracking and Analytics System. The application will provide a centralized platform for collecting, cleaning, storing and analyzing football player statistics across multiple seasons.
+The proposed solution is a Python-based application that will collect, process, organize, and analyze Kenyan Premier League player performance statistics.
 
-The system will use a relational database to organize information about players, clubs, matches, seasons and player performance metrics. The intended users include football scouts, club analysts, coaches, FKF administrators and sports journalists who require organized football statistics for player evaluation and performance analysis.
-
-Through an interactive application, users will be able to search for players, retrieve historical statistics, compare player performances across seasons and view statistical insights through data visualizations. The proposed solution aims to reduce data fragmentation, improve access to historical football records and support data-driven football analysis.
+The application will use Python and Pandas to clean and process the collected data, SQLite to store and manage the records, and Streamlit to provide an interactive interface where users can search, retrieve, compare, and analyze player goal-scoring performance across different seasons.
 
 ## 5. Proposed Application Functionalities
-- Player Data Management - Allow users to add, view, update and manage football player records.
-- Data Validation and Cleaning - Identify missing, inconsistent and duplicate records to improve data quality.
-- Player Performance Tracking - Store and retrieve player statistics across different seasons.
-- Player Search and Comparison - Allow users to search for players and compare their performance metrics.
-- Performance Dashboard - Display player statistics and performance insights using interactive charts and visualizations.
+- Player Data Management - Store and manage player names, clubs, goals scored, seasons, and data sources.
+- Data Cleaning and Validation - Identify and handle missing values, duplicate records, and inconsistent data
+- Performance Tracking - Track and display player goals across the 2024/2025 and 2025/2026 seasons.
+- Player Search - Allow users to search for players and retrieve their goal-scoring statistics.
+- Player Comparison - Compare players based on their goal-scoring performance.
+- Data Visualization - Display player statistics through charts and dashboards to make comparisons and trends easier to understand.
 
 ## 6. Data Requirements and Sources
 **Data requirements**
@@ -60,21 +59,11 @@ Player statistics are collected from the Kenya Football Data and initially organ
 - Git and GitHub - Version control and managing the project's source code.
 
 ## 8. Project Scope
-**In Scope**
-- Collecting and importing Kenyan Premier League player statistics from available data sources.
-- Cleaning and validating football datasets to improve data accuracy and consistency.
-- Managing player, club, match and season records.
-- Storing football statistics in a relational database.
-- Searching for players and retrieving their historical performance records.
-- Displaying player statistics and performance insights through an interactive StreamIit dashboard.
+The initial version of the application will focus on Kenyan Premier League Top Scorers statistics from the 2024/2025 and 2025/2026 seasons. The available dataset will contain player names, clubs, goals scored, seasons, and data sources.
 
-**Out of Scope**
-This project will not cover the following areas:
-- Live match updates and real-time score tracking.
-- Predicting future player performance using machine learning.
-- Video analysis and automated player tracking.
-- Managing club finances, transfers and player contracts.
-- Automated data collection from every football website.
+The project will focus on collecting, cleaning, storing, retrieving, comparing, and visualizing player goal-scoring statistics.
+
+The initial version will not include live match updates, automated web scraping, machine learning predictions, video analysis, or financial and transfer data.
 
   ## 9. Python Concepts to Demonstrate
 **Variables, Data Types and Control Flow**
