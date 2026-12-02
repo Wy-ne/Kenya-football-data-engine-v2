@@ -89,3 +89,14 @@ The initial version will not include live match updates, automated web scraping,
 
 **Database Operations**
 - SQL and SQLite will be used to create database tables, insert, retrieve, update and delete football records, and query player performance statistics across multiple seasons.
+
+## Project Summary
+  "During the initial development of my project, I focused on collecting and preparing Kenya Premier League player performance data for the 2024/2025 and 2025/2026 seasons.
+
+I used Python Requests and BeautifulSoup to extract player statistics from Kenya Football Data. I then exported the extracted information into separate CSV files for each season.
+
+After that, I developed a Python script to combine both files into a single dataset containing 473 records. I introduced Pandas to inspect the dataset, understand its structure, check for missing values and identify duplicate records.
+
+During the cleaning process, I discovered one exact duplicate record, which I planned to remove using Pandas' drop_duplicates() method. This would leave us with 472 unique records.
+
+The next stage is to store the cleaned data in an SQLite database and use it to perform player performance analysis."
